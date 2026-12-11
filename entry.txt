@@ -1,0 +1,1 @@
+It works on my machine — I forgot the fix was a file I never committed, and found out live at 9:03 with the client watching checkout spin forever.
